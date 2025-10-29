@@ -15,7 +15,7 @@ Perform a network scan using Nmap to identify open ports and running services on
 
 ## 🧠 Tools Used
 - Nmap
-- Ubuntu Desktop / Terminal
+- Terminal
 - Git & GitHub
 
 ---
@@ -43,13 +43,6 @@ Ports found open on `172.16.31.27`:
 - `screenshots/nmap_scan_output.png`
 - `screenshots/terminal_running_nmap.png`
 
----
-
-## 🎥 Demo Video
-Title: "How to Perform a Basic Network Scan with Nmap"  
-Upload link: (paste your YouTube or LinkedIn video link here)
-
----
 
 ## 📚 References & Notes
 - Only scanned lab/local target(s) under my control.
